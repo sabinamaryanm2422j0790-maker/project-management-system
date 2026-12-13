@@ -1,0 +1,6 @@
+{
+  "name": "Project Management System (PMS)",
+  "description": "Enterprise-grade Project Management System with role-based access control, interactive Kanban boards, milestone timelines, team workload tracking, calendar, document management, and comprehensive analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
